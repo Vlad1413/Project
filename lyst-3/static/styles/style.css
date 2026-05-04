@@ -1,0 +1,25 @@
+.img-2 {
+
+    height: auto;
+    width: 200px;
+}
+
+.perexodnik {
+ justify-content: space-between;
+}
+
+.naz {
+    text-align: left;
+   
+   
+}
+
+.ocnov {
+    text-align: center;
+   
+}
+
+.pered {
+    text-align: right;
+   
+}
